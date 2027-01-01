@@ -24,6 +24,7 @@ class AuraApp(tk.Tk):
         # only here not anywhere else !! 
         self.resizable(False, False)
         self.attributes("-topmost", True)
+        # remove the line above this if you don't want you app to float above other apps
 
         self.bg_dark = "#121216"
         self.card_bg = "#1C1C22"
